@@ -1,0 +1,488 @@
+MASTER PROMPT: SKIN DISEASE DETECTOR WEB APPLICATION
+
+Build a complete, highly polished, responsive web application named "Skin Disease Detector".
+
+PROJECT GOAL
+Create an AI-powered web application that allows users to:
+1. Upload a skin image from their device gallery.
+2. Capture a live photo using their camera.
+3. Answer symptom-related questions.
+4. Send both image and answers to the Gemini API.
+5. Receive a detailed probable diagnosis.
+6. Display confidence score, precautions, and treatment suggestions.
+7. Present the result in a clean and professional medical-style interface.
+
+IMPORTANT ARCHITECTURE
+- Frontend-focused project.
+- No full backend required.
+- Use HTML, CSS, JavaScript.
+- Optional lightweight Node.js proxy only if needed to protect API key.
+- LocalStorage can be used for history.
+- Must be fully functional with Gemini API integration.
+- Modular code structure.
+- Production-quality UI and UX.
+
+TECH STACK
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Gemini API
+- LocalStorage
+- Optional Node.js Express proxy
+- Responsive design
+
+PROJECT NAME
+Skin Disease Detector
+
+APPLICATION TAGLINE
+"AI-powered preliminary skin condition analysis"
+
+DESIGN STYLE
+- Modern medical dashboard
+- Clean white interface
+- Blue and teal accents
+- Rounded corners
+- Smooth animations
+- Glassmorphism cards
+- Soft shadows
+- Professional healthcare look
+
+COLOR PALETTE
+- Primary: #0EA5E9
+- Secondary: #14B8A6
+- Accent: #22C55E
+- Warning: #F59E0B
+- Danger: #EF4444
+- Background: #F8FAFC
+- Card: #FFFFFF
+- Text Dark: #0F172A
+- Text Light: #64748B
+
+TYPOGRAPHY
+- Font Family: Inter, Poppins, or Nunito Sans
+- Large bold headings
+- Readable body text
+- Excellent spacing
+
+LAYOUT STRUCTURE
+1. Sticky navigation bar
+2. Hero section
+3. Upload section
+4. Symptom questionnaire
+5. Analysis progress section
+6. Results section
+7. History section
+8. Footer
+9. Disclaimer modal
+
+NAVIGATION BAR
+Include:
+- Logo icon
+- Application title
+- Home
+- Analyze
+- History
+- About
+- Disclaimer
+- Dark mode toggle
+
+HERO SECTION
+Include:
+- Large title "Skin Disease Detector"
+- Subtitle explaining AI-powered analysis
+- Medical illustration
+- CTA button "Start Analysis"
+- Trust badges:
+- Secure
+- Private
+- AI Powered
+- Fast Results
+
+UPLOAD SECTION
+Create a drag-and-drop upload card.
+Support:
+- JPG
+- PNG
+- JPEG
+- WEBP
+
+Include buttons:
+- Upload from Gallery
+- Open Camera
+- Remove Image
+
+Show:
+- Preview image
+- File size
+- File name
+- Resolution
+
+CAMERA FUNCTIONALITY
+Use getUserMedia().
+Allow:
+- Open camera
+- Switch front/back camera
+- Capture photo
+- Retake photo
+- Save captured image
+
+IMAGE VALIDATION
+- Ensure image exists.
+- Limit size to 10MB.
+- Show errors for invalid files.
+
+QUESTIONNAIRE SECTION
+Ask the following questions:
+
+1. Age
+2. Gender
+3. How many days have you had this condition?
+4. Which body part is affected?
+5. Is it itchy?
+6. Is there burning sensation?
+7. Is there pain?
+8. Is there redness?
+9. Is there swelling?
+10. Is there scaling or flaking?
+11. Is there pus?
+12. Is there bleeding?
+13. Is there fever?
+14. Has it spread recently?
+15. Have you used any medicine?
+16. Do you have allergies?
+17. Any chronic illnesses?
+18. Recent insect bite?
+19. Recent exposure to chemicals?
+20. Severity level (1–10)
+
+INPUT TYPES
+- Text fields
+- Number fields
+- Radio buttons
+- Checkboxes
+- Dropdowns
+- Sliders
+
+FORM UX
+- Multi-step wizard
+- Progress indicator
+- Previous/Next buttons
+- Validation
+- Autosave to LocalStorage
+
+ANALYZE BUTTON
+Large animated button labeled:
+"Analyze Skin Condition"
+
+When clicked:
+- Validate image
+- Validate questionnaire
+- Show loading screen
+- Send request to Gemini
+
+GEMINI API INTEGRATION
+Use the official Gemini API from Google AI Studio.
+
+API MODEL
+gemini-2.5-flash
+
+REQUEST CONTENT
+Send:
+1. Uploaded image
+2. Questionnaire responses
+3. Carefully engineered prompt
+
+AI SYSTEM PROMPT
+"You are a highly experienced dermatologist AI assistant. Analyze the provided skin image and symptom data. Return a structured response containing probable condition, confidence percentage, possible causes, severity, precautions, home care suggestions, recommended over-the-counter treatments, and when to consult a dermatologist. Clearly state that this is not a confirmed medical diagnosis."
+
+EXPECTED JSON RESPONSE
+{
+"condition": "",
+"confidence": "",
+"severity": "",
+"description": "",
+"possible_causes": [],
+"symptoms_matched": [],
+"home_remedies": [],
+"medications": [],
+"precautions": [],
+"consult_doctor_if": [],
+"emergency_warning": "",
+"disclaimer": ""
+}
+
+LOADING SCREEN
+Display:
+- Animated scanning effect
+- Progress bar
+- Rotating medical icon
+- Status messages:
+- Uploading image
+- Processing symptoms
+- Consulting AI
+- Generating report
+
+RESULT SECTION
+Display:
+- Probable condition
+- Confidence percentage
+- Severity badge
+- Detailed explanation
+- Symptoms matched
+- Causes
+- Remedies
+- Medications
+- Precautions
+- Doctor consultation advice
+- Emergency warning
+- Disclaimer
+
+CONFIDENCE VISUALIZATION
+Use circular progress ring.
+
+SEVERITY BADGES
+- Mild (green)
+- Moderate (yellow)
+- Severe (red)
+
+MEDICATION NOTE
+Only suggest common non-prescription options.
+Always advise professional consultation.
+
+RESULT ACTION BUTTONS
+- Download Report
+- Print Report
+- Copy Summary
+- Save to History
+- Start New Analysis
+
+PDF REPORT
+Generate a report including:
+- Date and time
+- Uploaded image
+- Symptom responses
+- AI findings
+- Disclaimer
+
+HISTORY SECTION
+Store past analyses in LocalStorage.
+Display:
+- Thumbnail
+- Condition
+- Confidence
+- Date
+- View Report
+- Delete
+
+SEARCH HISTORY
+Allow users to search prior results.
+
+FILTER HISTORY
+Filter by:
+- Date
+- Severity
+- Condition
+
+DISCLAIMER MODAL
+Show before first analysis:
+"This tool provides AI-generated preliminary information and is not a substitute for professional medical diagnosis."
+
+ABOUT SECTION
+Explain:
+- How the AI works
+- Privacy policy
+- Limitations
+- Supported conditions
+
+SUPPORTED CONDITIONS EXAMPLES
+- Acne
+- Eczema
+- Psoriasis
+- Ringworm
+- Melasma
+- Rosacea
+- Dermatitis
+- Hives
+- Impetigo
+- Vitiligo
+- Fungal infections
+- Contact allergies
+
+PRIVACY FEATURES
+- No automatic cloud storage
+- Local-only history
+- Manual delete
+- Optional API proxy
+
+ANIMATIONS
+- Fade-in cards
+- Hover scaling
+- Smooth transitions
+- Skeleton loaders
+
+ACCESSIBILITY
+- ARIA labels
+- Keyboard navigation
+- Screen reader support
+- High contrast support
+
+RESPONSIVE DESIGN
+Support:
+- Mobile phones
+- Tablets
+- Laptops
+- Large monitors
+
+MOBILE UX
+- Touch-friendly buttons
+- Bottom spacing
+- Optimized camera interface
+
+DARK MODE
+Implement dark and light themes.
+Remember user preference.
+
+ERROR HANDLING
+Show friendly messages for:
+- Missing image
+- Invalid image
+- API failure
+- No internet
+- Parsing errors
+- Camera denied
+
+OFFLINE DETECTION
+Notify users when offline.
+
+TOAST NOTIFICATIONS
+Use animated toast messages.
+
+FORM VALIDATION
+Require:
+- Image
+- Essential symptom answers
+
+LOCAL STORAGE KEYS
+- theme
+- analysisHistory
+- draftSymptoms
+- disclaimerAccepted
+
+FILE STRUCTURE
+/index.html
+/styles.css
+/script.js
+/gemini.js
+/pdf.js
+/assets/
+
+INDEX.HTML
+Contains all sections and semantic structure.
+
+STYLES.CSS
+Contains:
+- Theme variables
+- Layout styles
+- Components
+- Animations
+- Responsive breakpoints
+
+SCRIPT.JS
+Handles:
+- UI logic
+- Form validation
+- Camera
+- LocalStorage
+- Rendering
+
+GEMINI.JS
+Handles:
+- API request
+- Prompt creation
+- Response parsing
+
+PDF.JS
+Handles PDF report generation.
+
+PROMPT BUILDER
+Combine:
+- Symptoms
+- Duration
+- Body location
+- Severity
+- Image
+
+JSON PARSER
+Strip markdown code fences if present.
+Safely parse AI response.
+
+SECURITY NOTE
+If API key is stored client-side, clearly document risks.
+Recommend proxy for production.
+
+PERFORMANCE
+- Compress images before upload
+- Lazy-load sections
+- Debounce inputs
+
+IMAGE PROCESSING
+Resize large images to reasonable dimensions before sending.
+
+PLACEHOLDER DATA
+Include sample analysis for testing.
+
+UNIT TESTING SUPPORT
+Structure functions for easy testing.
+
+CODE QUALITY
+- Well-commented
+- Reusable functions
+- Clean naming conventions
+
+USER FLOW
+1. Open website
+2. Read hero section
+3. Upload or capture image
+4. Answer questions
+5. Accept disclaimer
+6. Click Analyze
+7. View AI report
+8. Save or download report
+
+RESULT DISCLAIMER
+"This analysis is AI-generated and intended for educational purposes only. Consult a qualified dermatologist for an accurate diagnosis."
+
+FOOTER
+Include:
+- Copyright
+- Privacy
+- Terms
+- Contact
+
+CONTACT SECTION
+Provide placeholder support email.
+
+FUTURE ENHANCEMENTS
+- Doctor chat
+- Multi-language support
+- Disease comparison
+- Analytics dashboard
+
+CODE OUTPUT REQUIREMENTS
+Generate complete working code for:
+- index.html
+- styles.css
+- script.js
+- gemini.js
+
+QUALITY REQUIREMENTS
+- Professional design
+- Production-ready frontend
+- Fully responsive
+- Interactive components
+- Real camera support
+- Gemini integration
+- Structured medical reports
+
+FINAL GOAL
+Deliver a visually stunning, intelligent web application that allows users to upload or capture a skin image, answer symptom questions, and receive a detailed AI-generated preliminary analysis with confidence scores, precautions, remedies, and a professional downloadable report.
